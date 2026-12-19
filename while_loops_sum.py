@@ -1,4 +1,4 @@
-count = 0
+count = 1
 total = 0
 
 while count <= 20:
